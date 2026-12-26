@@ -1,3 +1,0 @@
-.class public interface abstract Lzs9;
-.super Ljava/lang/Object;
-.source "SourceFile"
