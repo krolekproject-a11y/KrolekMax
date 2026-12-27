@@ -21,7 +21,7 @@
 
     sget-object v0, Lple;->d:Lple;
 
-    const v0, -0xff8501
+    const v0, -0x8600
 
     sput v0, Lojj;->d:I
 

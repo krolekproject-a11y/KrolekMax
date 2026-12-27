@@ -19,7 +19,7 @@
 
     const v0, -0xff6501
 
-    const v1, -0xff8501
+    const v1, -0x8600
 
     filled-new-array {v0, v1}, [I
 

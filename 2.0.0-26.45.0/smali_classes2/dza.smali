@@ -31,7 +31,7 @@
 
     new-instance v0, Ldza;
 
-    const v1, -0xff8501
+    const v1, -0x8600
 
     filled-new-array {v1}, [I
 

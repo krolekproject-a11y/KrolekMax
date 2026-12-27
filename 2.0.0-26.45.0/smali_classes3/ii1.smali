@@ -166,7 +166,7 @@
 
     const v1, -0x55b301
 
-    const v2, -0xff8501
+    const v2, -0x8600
 
     const v3, -0xc57605
 

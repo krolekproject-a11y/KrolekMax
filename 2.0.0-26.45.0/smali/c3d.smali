@@ -36,11 +36,11 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    const v0, -0xffd901
+    const v0, -0x8600
 
-    const v1, -0x5aff3a
+    const v1, -0x4cb900
 
-    const v2, -0xff3301
+    const v2, -0x5000
 
     filled-new-array {v2, v0, v1}, [I
 

@@ -7874,7 +7874,7 @@
 
     if-ne p0, v0, :cond_154
 
-    const p0, -0xff8501
+    const p0, -0x8600
 
     return p0
 

@@ -45,7 +45,7 @@
 
     new-instance v0, Lcxa;
 
-    const v1, -0xff8501
+    const v1, -0x8600
 
     invoke-direct {v0, v1}, Lcxa;-><init>(I)V
 

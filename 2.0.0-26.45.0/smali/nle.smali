@@ -1340,7 +1340,7 @@
 
     const v15, -0xdfdddb
 
-    const v16, -0xff8501
+    const v16, -0x8600
 
     const v6, -0xd1795d
 
@@ -3872,7 +3872,7 @@
 
     const/16 v48, -0x1
 
-    const v49, -0xff8501
+    const v49, -0x8600
 
     const v39, -0xeb7572
 
@@ -11496,7 +11496,7 @@
 
     const v14, -0xd6dbde
 
-    const v15, -0xff8501
+    const v15, -0x8600
 
     const v5, -0x44b7c1
 
@@ -14022,7 +14022,7 @@
 
     const/16 v48, -0x1
 
-    const v49, -0xff8501
+    const v49, -0x8600
 
     const v39, -0x2198a6
 
@@ -16570,7 +16570,7 @@
 
     const v48, -0xdfe1e3
 
-    const v49, -0xff8501
+    const v49, -0x8600
 
     const v39, -0x32c87e
 
@@ -19070,7 +19070,7 @@
 
     new-instance v1, Lkle;
 
-    const v12, -0xff8501
+    const v12, -0x8600
 
     const v2, -0x2fac71
 
@@ -21612,7 +21612,7 @@
 
     const v48, -0xeee5d7
 
-    const v49, -0xff8501
+    const v49, -0x8600
 
     const v39, -0x59c5c6
 
@@ -24140,7 +24140,7 @@
 
     const/4 v11, -0x1
 
-    const v12, -0xff8501
+    const v12, -0x8600
 
     const v2, -0x26c9ca
 
@@ -26698,7 +26698,7 @@
 
     new-instance v1, Lkle;
 
-    const v12, -0xff8501
+    const v12, -0x8600
 
     const v2, -0xd25ccc
 
@@ -29214,7 +29214,7 @@
 
     const/16 v48, -0x1
 
-    const v49, -0xff8501
+    const v49, -0x8600
 
     const v39, -0xd25ccc
 
@@ -31770,7 +31770,7 @@
 
     const v14, -0xd7dad3
 
-    const v15, -0xff8501
+    const v15, -0x8600
 
     const v5, -0x95b201
 
@@ -34288,7 +34288,7 @@
 
     const/16 v48, -0x1
 
-    const v49, -0xff8501
+    const v49, -0x8600
 
     const v39, -0xa2c201
 
@@ -36810,7 +36810,7 @@
 
     const v8, -0x29f9f8f8
 
-    const v9, -0xff8501
+    const v9, -0x8600
 
     const v10, -0xd439bc
 
@@ -36836,7 +36836,7 @@
 
     const v9, -0xf9f8f8
 
-    const v10, -0xff8501
+    const v10, -0x8600
 
     const v11, -0xd439bc
 
@@ -36848,9 +36848,9 @@
 
     const v14, -0xdad9d3
 
-    const v15, -0xff8501
+    const v15, -0x8600
 
-    const v5, -0xff8501
+    const v5, -0x8600
 
     const v6, 0x70ffffff
 
@@ -36892,7 +36892,7 @@
 
     const v14, 0x733d434a
 
-    const v6, -0xff8501
+    const v6, -0x8600
 
     const v7, -0xcdcdcc
 
@@ -36912,7 +36912,7 @@
 
     new-instance v0, Li41;
 
-    const v2, -0xff8501
+    const v2, -0x8600
 
     const v3, 0x17ffffff
 
@@ -37942,7 +37942,7 @@
 
     new-instance v7, Lss3;
 
-    const v8, -0xff8501
+    const v8, -0x8600
 
     const/4 v10, 0x4
 
@@ -38028,7 +38028,7 @@
 
     const v40, -0xf1f1ef
 
-    const v41, -0xff8501
+    const v41, -0x8600
 
     const v42, -0xbebcba
 
@@ -38078,7 +38078,7 @@
 
     const v39, -0xdad9d3
 
-    const v40, -0xff8501
+    const v40, -0x8600
 
     const/16 v41, -0x1
 
@@ -38096,7 +38096,7 @@
 
     const v41, 0x47ffffff
 
-    const v42, -0xff8501
+    const v42, -0x8600
 
     const v43, -0xe8e7e4
 
@@ -38528,7 +38528,7 @@
 
     const v1, -0x828281
 
-    const v8, -0xff8501
+    const v8, -0x8600
 
     invoke-direct {v0, v1, v8}, Li41;-><init>(II)V
 
@@ -39326,7 +39326,7 @@
 
     const/4 v8, -0x1
 
-    const v9, -0xff8501
+    const v9, -0x8600
 
     const v10, -0xe541bd
 
@@ -39352,7 +39352,7 @@
 
     const/4 v9, -0x1
 
-    const v10, -0xff8501
+    const v10, -0x8600
 
     const v11, -0xe541bd
 
@@ -39364,9 +39364,9 @@
 
     const/4 v14, -0x1
 
-    const v15, -0xff8501
+    const v15, -0x8600
 
-    const v5, -0xff8501
+    const v5, -0x8600
 
     const v6, -0x7af3f2f2
 
@@ -39424,7 +39424,7 @@
 
     new-instance v0, Li41;
 
-    const v1, -0xff8501
+    const v1, -0x8600
 
     const v2, 0x14090909
 
@@ -40014,7 +40014,7 @@
 
     const v41, -0xd0d0e
 
-    const v42, -0xff8501
+    const v42, -0x8600
 
     const v43, 0x3d007aff
 
@@ -40098,11 +40098,11 @@
 
     const v62, -0xd0d0e
 
-    const v64, -0xff8501
+    const v64, -0x8600
 
     const v65, -0x19b9ba
 
-    const v66, -0xff8501
+    const v66, -0x8600
 
     const v67, -0xcfc4
 
@@ -40116,7 +40116,7 @@
 
     const v72, -0x847d67
 
-    const v73, -0xff8501
+    const v73, -0x8600
 
     const v74, -0x70f9f8f8
 
@@ -40128,7 +40128,7 @@
 
     const v47, 0x5c007aff
 
-    const v43, -0xff8501
+    const v43, -0x8600
 
     const/16 v44, -0x1
 
@@ -40424,7 +40424,7 @@
 
     new-instance v2, Lss3;
 
-    const v5, -0xff8501
+    const v5, -0x8600
 
     const/4 v6, 0x5
 
@@ -40466,7 +40466,7 @@
 
     move-result-object v55
 
-    const v48, -0xff8501
+    const v48, -0x8600
 
     move-object/from16 v49, v1
 
@@ -40522,7 +40522,7 @@
 
     const/16 v49, -0x1
 
-    const v50, -0xff8501
+    const v50, -0x8600
 
     const v51, -0x12110e
 
@@ -40576,7 +40576,7 @@
 
     const v41, -0x9090a
 
-    const v42, -0xff8501
+    const v42, -0x8600
 
     const v43, -0xebebec    # -1.9683E38f
 
@@ -41044,7 +41044,7 @@
 
     const v1, -0x696967
 
-    const v5, -0xff8501
+    const v5, -0x8600
 
     invoke-direct {v0, v1, v5}, Li41;-><init>(II)V
 
@@ -41874,7 +41874,7 @@
 
     const v8, -0x29f9f8f8
 
-    const v9, -0xff8501
+    const v9, -0x8600
 
     const v10, -0xd439bc
 
@@ -41900,7 +41900,7 @@
 
     const v9, -0xf9f8f8
 
-    const v10, -0xff8501
+    const v10, -0x8600
 
     const v11, -0xd439bc
 
@@ -41912,9 +41912,9 @@
 
     const v14, -0xdad9d3
 
-    const v15, -0xff8501
+    const v15, -0x8600
 
-    const v5, -0xff8501
+    const v5, -0x8600
 
     const v6, 0x70ffffff
 
@@ -41956,7 +41956,7 @@
 
     const v14, 0x732e3338
 
-    const v6, -0xff8501
+    const v6, -0x8600
 
     const v7, -0xbcbbab
 
@@ -41976,7 +41976,7 @@
 
     new-instance v0, Li41;
 
-    const v2, -0xff8501
+    const v2, -0x8600
 
     const v3, 0x17ffffff
 
@@ -42772,7 +42772,7 @@
 
     new-instance v9, Lmm7;
 
-    const v7, -0xff8501
+    const v7, -0x8600
 
     invoke-direct {v9, v2, v12, v7, v13}, Lmm7;-><init>(IIII)V
 
@@ -43010,7 +43010,7 @@
 
     new-instance v7, Lss3;
 
-    const v8, -0xff8501
+    const v8, -0x8600
 
     const/4 v10, 0x4
 
@@ -43098,7 +43098,7 @@
 
     const v40, -0xebebec    # -1.9683E38f
 
-    const v41, -0xff8501
+    const v41, -0x8600
 
     const v42, -0xbebcba
 
@@ -43156,7 +43156,7 @@
 
     const v39, -0xdad9d3
 
-    const v40, -0xff8501
+    const v40, -0x8600
 
     const/16 v41, -0x1
 
@@ -43174,7 +43174,7 @@
 
     const v41, 0x47ffffff
 
-    const v42, -0xff8501
+    const v42, -0x8600
 
     const v43, -0xe8e7e4
 
@@ -43612,7 +43612,7 @@
 
     const v1, -0x828281
 
-    const v7, -0xff8501
+    const v7, -0x8600
 
     invoke-direct {v0, v1, v7}, Li41;-><init>(II)V
 
@@ -44408,7 +44408,7 @@
 
     const/4 v6, -0x1
 
-    const v7, -0xff8501
+    const v7, -0x8600
 
     const v8, -0xe541bd
 
@@ -44434,7 +44434,7 @@
 
     const/4 v7, -0x1
 
-    const v8, -0xff8501
+    const v8, -0x8600
 
     const v9, -0xe541bd
 
@@ -44446,9 +44446,9 @@
 
     const/4 v12, -0x1
 
-    const v13, -0xff8501
+    const v13, -0x8600
 
-    const v3, -0xff8501
+    const v3, -0x8600
 
     const v4, -0x7af3f2f2
 
@@ -44488,7 +44488,7 @@
 
     const v13, 0x520c0d0e
 
-    const v5, -0xff8501
+    const v5, -0x8600
 
     const v6, -0x16140f
 
@@ -44506,7 +44506,7 @@
 
     new-instance v0, Li41;
 
-    const v1, -0xff8501
+    const v1, -0x8600
 
     const v2, 0x14090909
 
@@ -45558,7 +45558,7 @@
 
     move-result-object v56
 
-    const v49, -0xff8501
+    const v49, -0x8600
 
     move-object/from16 v50, v3
 
@@ -45670,7 +45670,7 @@
 
     const v40, -0x9090a
 
-    const v41, -0xff8501
+    const v41, -0x8600
 
     const v42, -0xebebec    # -1.9683E38f
 
@@ -45688,7 +45688,7 @@
 
     const v2, 0x1f060708
 
-    const v3, -0xff8501
+    const v3, -0x8600
 
     const v4, -0xe8e7e4
 
@@ -46140,7 +46140,7 @@
 
     const v1, -0x696967
 
-    const v2, -0xff8501
+    const v2, -0x8600
 
     invoke-direct {v0, v1, v2}, Li41;-><init>(II)V
 
@@ -47008,7 +47008,7 @@
 
     new-instance v1, Lkle;
 
-    const v12, -0xff8501
+    const v12, -0x8600
 
     const v2, -0x5d940b
 
