@@ -197,7 +197,7 @@
 
     const-string v8, "\u0422\u0451\u043c\u043d\u044b\u0439 \u0433\u0440\u0430\u0444\u0438\u0442"
 
-    const-string v1, "WhiteMAX \u0421\u0435\u0440\u0435\u0431\u0440\u043e"
+    const-string v1, "KrolekMax \u0421\u0435\u0440\u0435\u0431\u0440\u043e"
 
     const-string v2, "\u0413\u043b\u0443\u0431\u043e\u043a\u0438\u0439 \u043e\u043a\u0435\u0430\u043d"
 
@@ -8408,7 +8408,7 @@
     invoke-direct {v8, v0}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
     .line 1430
-    const-string v9, "\u041f\u0440\u0438\u043c\u0435\u0440 \u0441\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u044f WhiteMAX  \u2713\u2713"
+    const-string v9, "\u041f\u0440\u0438\u043c\u0435\u0440 \u0441\u043e\u043e\u0431\u0449\u0435\u043d\u0438\u044f KrolekMax  \u2713\u2713"
 
     invoke-virtual {v8, v9}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 

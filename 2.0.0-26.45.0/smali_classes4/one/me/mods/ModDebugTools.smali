@@ -357,7 +357,7 @@
     .registers 3
 
     .line 469
-    const-string v0, "WhiteMAX Panic Sim"
+    const-string v0, "KrolekMax Panic Sim"
 
     invoke-static {p0, v0, p1}, Lone/me/mods/ModDebugTools;->copyText(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
@@ -968,7 +968,7 @@
     .registers 3
 
     .line 551
-    const-string v0, "WhiteMAX Self-Check"
+    const-string v0, "KrolekMax Self-Check"
 
     invoke-static {p0, v0, p1}, Lone/me/mods/ModDebugTools;->copyText(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
@@ -1110,7 +1110,7 @@
 
     const-string v1, "\u041e\u0442\u043b\u0430\u0434\u043e\u0447\u043d\u044b\u0439 \u0442\u0440\u0435\u0432\u043e\u0436\u043d\u044b\u0439 \u0440\u0435\u0436\u0438\u043c"
 
-    const-string v2, "\u0412\u043a\u043b\u044e\u0447\u0438\u0442 \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0439 \u0442\u0440\u0435\u0432\u043e\u0436\u043d\u044b\u0439 \u0440\u0435\u0436\u0438\u043c (\u0438\u043a\u043e\u043d\u043a\u0430, \u043d\u0430\u0437\u0432\u0430\u043d\u0438\u0435, \u0441\u043a\u0440\u044b\u0442\u0438\u0435 WhiteMAX), \u043d\u043e \u041d\u0415 \u0437\u0430\u043a\u0440\u043e\u0435\u0442 \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 \u0438 \u0434\u043e\u0431\u0430\u0432\u0438\u0442 \u043f\u043b\u0430\u0432\u0430\u044e\u0449\u0443\u044e \u043a\u043d\u043e\u043f\u043a\u0443 \u0432\u044b\u0445\u043e\u0434\u0430 \u0441\u0432\u0435\u0440\u0445\u0443 \u0441\u043f\u0440\u0430\u0432\u0430."
+    const-string v2, "\u0412\u043a\u043b\u044e\u0447\u0438\u0442 \u043d\u0430\u0441\u0442\u043e\u044f\u0449\u0438\u0439 \u0442\u0440\u0435\u0432\u043e\u0436\u043d\u044b\u0439 \u0440\u0435\u0436\u0438\u043c (\u0438\u043a\u043e\u043d\u043a\u0430, \u043d\u0430\u0437\u0432\u0430\u043d\u0438\u0435, \u0441\u043a\u0440\u044b\u0442\u0438\u0435 KrolekMax), \u043d\u043e \u041d\u0415 \u0437\u0430\u043a\u0440\u043e\u0435\u0442 \u043f\u0440\u0438\u043b\u043e\u0436\u0435\u043d\u0438\u0435 \u0438 \u0434\u043e\u0431\u0430\u0432\u0438\u0442 \u043f\u043b\u0430\u0432\u0430\u044e\u0449\u0443\u044e \u043a\u043d\u043e\u043f\u043a\u0443 \u0432\u044b\u0445\u043e\u0434\u0430 \u0441\u0432\u0435\u0440\u0445\u0443 \u0441\u043f\u0440\u0430\u0432\u0430."
 
     const/4 v3, 0x0
 
@@ -1227,7 +1227,7 @@
     .registers 3
 
     .line 356
-    const-string v0, "WhiteMAX Diagnostics"
+    const-string v0, "KrolekMax Diagnostics"
 
     invoke-static {p0, v0, p1}, Lone/me/mods/ModDebugTools;->copyText(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
@@ -1259,7 +1259,7 @@
     .registers 3
 
     .line 381
-    const-string v0, "WhiteMAX Event Log"
+    const-string v0, "KrolekMax Event Log"
 
     invoke-static {p0, v0, p1}, Lone/me/mods/ModDebugTools;->copyText(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
@@ -1508,7 +1508,7 @@
     .registers 3
 
     .line 580
-    const-string v0, "WhiteMAX Prefs"
+    const-string v0, "KrolekMax Prefs"
 
     invoke-static {p0, v0, p1}, Lone/me/mods/ModDebugTools;->copyText(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;)V
 
@@ -1621,7 +1621,7 @@
 
     .line 69
     :try_start_58
-    const-string v0, "WhiteMAX"
+    const-string v0, "KrolekMax"
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -2104,14 +2104,14 @@
     invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     .line 457
-    const-string v7, "[3] \u041f\u0440\u043e\u0432\u0435\u0440\u043a\u0430 \u043c\u0430\u0441\u043a\u0438\u0440\u043e\u0432\u043a\u0438 (in-memory): WhiteMAX -> MAX = "
+    const-string v7, "[3] \u041f\u0440\u043e\u0432\u0435\u0440\u043a\u0430 \u043c\u0430\u0441\u043a\u0438\u0440\u043e\u0432\u043a\u0438 (in-memory): KrolekMax -> MAX = "
 
     invoke-virtual {v6, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     move-result-object v7
 
     .line 458
-    const-string v9, "WhiteMAX"
+    const-string v9, "KrolekMax"
 
     const-string v10, "MAX"
 
@@ -2619,7 +2619,7 @@
 
     invoke-direct {v1, p0, p1}, Lone/me/mods/ModDebugTools$$ExternalSyntheticLambda0;-><init>(Landroid/app/Activity;Ljava/lang/Object;)V
 
-    const-string p1, "\u0418\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u044b \u043e\u0442\u043b\u0430\u0434\u043a\u0438 WhiteMAX"
+    const-string p1, "\u0418\u043d\u0441\u0442\u0440\u0443\u043c\u0435\u043d\u0442\u044b \u043e\u0442\u043b\u0430\u0434\u043a\u0438 KrolekMax"
 
     invoke-static {p0, p1, v0, v1}, Lone/me/mods/ModDebugTools;->showNativeListDialog(Landroid/app/Activity;Ljava/lang/String;[Ljava/lang/String;Lone/me/mods/ModDebugTools$OnIndexClick;)V
 
@@ -2872,7 +2872,7 @@
 
     move-wide/from16 v29, v4
 
-    const-string v4, "WhiteMAX: 2.0.0-26.45.0 (code 6960)\nDevice: "
+    const-string v4, "KrolekMax: 2.0.0-26.45.0 (code 6960)\nDevice: "
 
     invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -3258,7 +3258,7 @@
 
     const-string v1, "\u0421\u0431\u0440\u043e\u0441\u0438\u0442\u044c \u0444\u043b\u0430\u0433 \u043f\u0435\u0440\u0432\u043e\u0433\u043e \u0437\u0430\u043f\u0443\u0441\u043a\u0430 \u0438 \u0441\u043a\u0440\u044b\u0442\u0438\u0435 \u0447\u0435\u0439\u043d\u0434\u0436\u043b\u043e\u0433\u0430"
 
-    const-string v2, "\u041f\u043e\u043a\u0430\u0437\u0430\u0442\u044c \u0441\u043d\u0435\u043a\u0431\u0430\u0440 \u00ab\u041d\u043e\u0432\u044b\u0435 \u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438 WhiteMAX\u00bb"
+    const-string v2, "\u041f\u043e\u043a\u0430\u0437\u0430\u0442\u044c \u0441\u043d\u0435\u043a\u0431\u0430\u0440 \u00ab\u041d\u043e\u0432\u044b\u0435 \u043d\u0430\u0441\u0442\u0440\u043e\u0439\u043a\u0438 KrolekMax\u00bb"
 
     const-string v3, "\u0421\u0431\u0440\u043e\u0441\u0438\u0442\u044c 24\u0447 \u0442\u0430\u0439\u043c\u0435\u0440 \u0438 \u0437\u0430\u043f\u0443\u0441\u0442\u0438\u0442\u044c \u0430\u0432\u0442\u043e\u043f\u0440\u043e\u0432\u0435\u0440\u043a\u0443 \u043e\u0431\u043d\u043e\u0432\u043b\u0435\u043d\u0438\u0439"
 
