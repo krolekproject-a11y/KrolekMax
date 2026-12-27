@@ -468,7 +468,6 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 277
     const/16 v3, 0xa
