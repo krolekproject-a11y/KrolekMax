@@ -1138,11 +1138,11 @@
 
     aput v4, p1, v3
 
-    const v4, -0x19140d
+    const v4, -0x4db3
 
     aput v4, p1, v1
 
-    const v1, -0x4b4235
+    const v1, -0x8600
 
     aput v1, p1, v0
 
@@ -1154,15 +1154,15 @@
     :cond_17
     new-array p1, v2, [I
 
-    const v4, -0xe7e2d9
+    const v4, -0x33b600
 
     aput v4, p1, v3
 
-    const v4, -0xc6bdad
+    const v4, -0x8600
 
     aput v4, p1, v1
 
-    const v1, -0x918878
+    const v1, -0x8600
 
     aput v1, p1, v0
 
@@ -12292,9 +12292,9 @@
 
     sget-object v9, Landroid/graphics/drawable/GradientDrawable$Orientation;->LEFT_RIGHT:Landroid/graphics/drawable/GradientDrawable$Orientation;
 
-    const v10, -0x615a50
+    const v10, -0x8600
 
-    const v11, -0x80706
+    const v11, -0x4db3
 
     filled-new-array {v11, v10}, [I
 
@@ -12314,7 +12314,7 @@
 
     move-result v2
 
-    const v9, 0x446e7580
+    const v9, 0x44ff7a00
 
     invoke-virtual {v8, v2, v9}, Landroid/graphics/drawable/GradientDrawable;->setStroke(II)V
 

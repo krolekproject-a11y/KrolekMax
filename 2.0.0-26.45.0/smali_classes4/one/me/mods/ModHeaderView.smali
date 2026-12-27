@@ -216,7 +216,7 @@
     .line 70
     iget-object v2, p0, Lone/me/mods/ModHeaderView;->versionView:Landroid/widget/TextView;
 
-    const-string v7, "\u0412\u0435\u0440\u0441\u0438\u044f 2.0.0  \u2022  \u0431\u0430\u0437\u0430 MAX 26.45.0"
+    const-string v7, ""
 
     invoke-virtual {v2, v7}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 

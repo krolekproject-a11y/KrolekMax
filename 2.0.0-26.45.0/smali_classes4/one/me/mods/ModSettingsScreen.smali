@@ -962,7 +962,6 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 325
     const-string v8, "wm_ic_dev"
@@ -981,7 +980,6 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 329
     const/16 v3, 0x28
@@ -994,7 +992,6 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 330
     nop
@@ -1019,7 +1016,6 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 332
     new-instance v9, Lone/me/settings/core/SettingsItem$EndViewType$Text;
@@ -1046,7 +1042,6 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 334
     const-string v8, "wm_ic_download"
@@ -1063,7 +1058,6 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 338
     const/16 v3, 0x32
@@ -1076,7 +1070,6 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 339
     nop
@@ -1111,7 +1104,6 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 342
     nop
@@ -1146,7 +1138,6 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 347
     const/16 v3, 0x3c
@@ -1159,7 +1150,6 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v3}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 348
     const-string v8, "wm_ic_clean"
@@ -1178,7 +1168,6 @@
 
     move-result-object v2
 
-    invoke-virtual {v0, v2}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     .line 352
     iget-object v2, v1, Lone/me/mods/ModSettingsScreen;->adapter:Lyo8;
